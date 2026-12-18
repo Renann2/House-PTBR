@@ -1,0 +1,60 @@
+HOUSE - TRADUÇÃO PT-BR (fã)
+===========================
+
+Tradução não oficial para português do Brasil do jogo House (Bark Bark Games).
+Feita para a versão 1.5.1 da Steam.
+Tradução: Renan (https://steamcommunity.com/id/_renan/)
+
+O que está traduzido
+--------------------
+- Diálogos de todos os personagens
+- Diários da Tabby e da Melody, com os títulos das páginas
+- Textos dos finais e créditos
+- Menus, opções, tela de morte, textos dos botões (Falar, Pegar, Ler...)
+- Tutoriais e telas com texto em imagem (acorde..., sonhe..., lembre...)
+- Fontes com acentos (á, ç, ã, é...)
+
+Ficaram em inglês, de propósito: "Game Over", nomes de teclas (Space, TAB,
+Shift, ESC), o "pm" do relógio, "Play/Stop" da flauta e os valores de
+gráficos (Low/Medium/High).
+
+COMO INSTALAR
+-------------
+1. Extraia esta pasta (House-PTBR) em qualquer lugar.
+   Dica: dentro da pasta do jogo é o jeito mais fácil.
+   (Steam > botão direito no House > Gerenciar > Ver arquivos locais)
+2. Feche o jogo.
+3. Dê dois cliques em INSTALAR.bat.
+4. Pronto. Abra o House pela Steam.
+
+O instalador acha a pasta do jogo sozinho. Ele confere se o House.exe é o
+original da versão 1.5.1 e faz backup de tudo que vai trocar na pasta
+"_backup_traducao", dentro da pasta do jogo.
+
+COMO REMOVER
+------------
+Dê dois cliques em DESINSTALAR.bat. Ele devolve os arquivos originais.
+Ou use na Steam: botão direito no House > Propriedades > Arquivos instalados
+> Verificar integridade dos arquivos.
+
+PROBLEMAS COMUNS
+----------------
+- "Este House.exe não é a versão esperada": o jogo foi atualizado ou o exe
+  já foi modificado. Verifique a integridade dos arquivos na Steam e rode o
+  INSTALAR.bat de novo. Se o jogo tiver atualizado, espere uma versão nova da
+  tradução.
+- Antivírus reclamando do House.exe: é um falso positivo, porque o exe foi
+  modificado (só os textos). Restaure da quarentena e adicione a pasta do
+  jogo nas exclusões do antivírus.
+- O Windows avisou sobre o .bat: clique em "Mais informações" > "Executar
+  assim mesmo". O .bat só chama o script arquivos\instalar.ps1, que você pode
+  abrir no Bloco de Notas e ler.
+- Atualização da Steam: se o jogo atualizar, a Steam troca o exe pelo
+  original e a tradução some. Rode o INSTALAR.bat de novo (se a versão for a
+  mesma) ou espere a atualização da tradução.
+
+O save do jogo não é alterado. Dá pra instalar e remover sem perder progresso.
+
+Este pacote NÃO contém o jogo. Ele só funciona em cima de uma cópia original
+do House. Todos os direitos do jogo pertencem à Bark Bark Games.
+Compre o jogo: https://store.steampowered.com/app/1444350/House/
